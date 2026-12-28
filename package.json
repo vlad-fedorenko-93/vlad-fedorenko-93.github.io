@@ -30,11 +30,12 @@
     "preview": "astro preview",
     "astro": "astro",
     "generate-types": "cf workers types",
-    "deploy": "cf deploy"
+    "deploy": "wrangler deploy --config wrangler.jsonc"
   },
   "devDependencies": {
     "@cloudflare/vite-plugin": "^2.0.0",
     "cf": "^1.4.0",
-    "shiki-transformer-copy-button": "^0.0.5"
+    "shiki-transformer-copy-button": "^0.0.5",
+    "wrangler": "^4.177.0"
   }
 }
