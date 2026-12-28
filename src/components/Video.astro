@@ -1,8 +1,22 @@
 ---
-const { src } = Astro.props;
+interface Props {
+  src: string;
+}
+
+const videos = import.meta.glob<string>(
+  '../assets/videos/*.{mp4,webm}',
+  { eager: true, query: '?url', import: 'default' },
+);
+
+const { src: videoKey } = Astro.props;
+const videoSrc = videos[`../assets/videos/${videoKey}`];
+
+if (!videoSrc) {
+  throw new Error(`Video asset not found: ${videoKey}`);
+}
 ---
 
-<video class="video" autoplay loop muted src={src}></video>
+<video class="video" autoplay loop muted src={videoSrc}></video>
 
 
 <style>

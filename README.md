@@ -1,19 +1,12 @@
-# Keystatic in Astro
+# vladfedorenko.com
 
-This template shows how you can use Keystatic in an Astro site.
+Personal portfolio and blog built with Astro.
 
-To setup:
+## Development
 
 ```bash
 npm install
-```
-
-To run:
-
-```
 npm run dev
 ```
 
-Admin UI: [http://127.0.0.1:4321/keystatic](http://127.0.0.1:4321/keystatic)
-
-Homepage: [http://localhost:4321](http://localhost:4321)
+Open [http://localhost:4321](http://localhost:4321) to view the site.
