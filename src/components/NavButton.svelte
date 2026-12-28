@@ -2,7 +2,7 @@
     let { title, label, slug } = $props()
 </script>
 
-<a class="rounded p-4" href={slug}>
+<a class="rounded p-4" href={`/portfolio/${slug}/`}>
     <p>{label}</p>
     <h4 class="text-xl font-bold">{title}</h4>
 </a>
